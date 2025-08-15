@@ -30,6 +30,8 @@ Python Source code Files
 
 
 2) Press room of MSIT(Ministry of Ministry of Science and ICT in South Korea) 정보통신과학기술부의 보도자료
+
+- Link: [과기정통부-산업부 인공 지능 대전환 손잡다](https://www.msit.go.kr/bbs/view.do?sCode=user&mId=307&mPid=208&pageIndex=&bbsSeqNo=94&nttSeqNo=3186135&searchOpt=ALL&searchTxt=)
 ![Press room of MSIT(Ministry of Ministry of Science and ICT in South Korea) screenshot](./image/sample_msit_pressroom_screenshot.png)
 
  - Result of odf_inspector.py `samplefile/250815 조간 (보도) 과기정통부-산업부 AI 대전환 손잡다(수정).odt`
